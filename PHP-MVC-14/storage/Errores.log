@@ -1,0 +1,26 @@
+2026-02-13 13:01:34 | GUARDAR | SQLSTATE[42S02]: Base table or view not found: 1146 Table 'centro2.alumnos' doesn't exist | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:02:07 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:02:30 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:02:31 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:02:32 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:02:33 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:02:34 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:05:56 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:05:57 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:05:58 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:05:59 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:07:24 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:15:33 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:15:34 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:19:13 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:19:15 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:19:33 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:19:36 | GUARDAR | SQLSTATE[01000]: Warning: 1265 Data truncated for column 'edad' at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:22:14 | GUARDAR | SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'fecha_creacion' cannot be null | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:22:16 | GUARDAR | SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'fecha_creacion' cannot be null | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:22:17 | GUARDAR | SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'fecha_creacion' cannot be null | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:22:36 | GUARDAR | SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'fecha_creacion' cannot be null | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:23:48 | GUARDAR | SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:23:54 | GUARDAR | SQLSTATE[21S01]: Insert value list does not match column list: 1136 Column count doesn't match value count at row 1 | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Modelos\RepositorioAlumnos.php | 24
+2026-02-13 13:26:15 | GUARDAR | El nombre del alumno debe tener al menos 3 caracteres | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Controladores\ControladorAlumnos.php | 116
+2026-02-13 13:27:50 | GUARDAR | El nombre del alumno debe tener al menos 3 caracteres | C:\xampp\htdocs\work\PHP(MVC+PDO+MySQL)14\app\Controladores\ControladorAlumnos.php | 116
